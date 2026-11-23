@@ -1,0 +1,77 @@
+# ── MARK LV — what never belongs in the repository ──────────────────────────
+# Everything listed here is created by the app on first run. A fresh clone with
+# none of it present boots straight to the setup screen, which is the intended
+# first experience — so nothing here needs to be committed, and some of it must
+# never be.
+
+# ── Secrets. Committing any of these publishes them. ──────────────────────────
+# your Gemini API key, plus per-plugin credentials
+config/api_keys.json
+# a LINKED WhatsApp session — committing it hands
+config/whatsapp_web/
+                              # somebody your WhatsApp account, not just a key
+# Google OAuth tokens (Gmail / Calendar plugins)
+**/token*.json
+# Google OAuth client secrets
+**/client_secret*.json
+*credentials*.json
+.env
+.env.*
+
+# ── Personal data the assistant accumulates about you ─────────────────────────
+memory/long_term.json
+memory/notes.json
+memory/notes.corrupt.json
+memory/chats.json
+memory/ui_state.json
+memory/*.db
+
+# ── Python build noise ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Editors and operating systems ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Runtime output ────────────────────────────────────────────────────────────
+*.log
+logs/
+downloads/
+screenshots/
+
+# Encrypted site logins (see actions/credential_vault.py)
+config/vault.enc
+config/vault.key
+
+# Offline assistant: its private copy of your history, and the downloaded speech model
+memory/offline_history.json
+models/
+
+# Learned lessons and noticed routines (private to this PC)
+memory/lessons.json
+memory/routines.json
+
+# Gesture control: local databases, secrets and runtime data (never commit)
+*.db
+smtp_config.json
+first_run_admin.txt
+gesture_tuning.json
+app.log*
+.pytest_cache/
