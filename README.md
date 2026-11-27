@@ -16,9 +16,9 @@
 ![Platform](https://img.shields.io/badge/OS-Windows%2010%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)
 
 [About](#-about) 
-• [Features](#-features) 
-• [Screenshots](#-screenshots) 
-• [Quick Start](#-quick-start) 
+-• [Features](#-features) 
+-• [Screenshots](#-screenshots) 
+-• [Quick Start](#-quick-start) 
 • [Portable Installer](#-portable-installer-windows) 
 • [Architecture](#️-system-architecture) 
 • [Gestures](#️-gesture-reference) 
