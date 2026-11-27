@@ -14,7 +14,7 @@
 ![Voice AI](https://img.shields.io/badge/Voice%20AI-Gemini%20Live%20%7C%20Whisper%20%7C%20Vosk-FF6F00?style=flat-square)
 ![Tests](https://img.shields.io/badge/Tests-633%20Passing-2EA44F?style=flat-square)
 ![Platform](https://img.shields.io/badge/OS-Windows%2010%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)
-
+##Table of contents
 [About](#-about) 
 -• [Features](#-features) 
 -• [Screenshots](#-screenshots) 
