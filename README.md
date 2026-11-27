@@ -15,9 +15,9 @@
 ![Tests](https://img.shields.io/badge/Tests-633%20Passing-2EA44F?style=flat-square)
 ![Platform](https://img.shields.io/badge/OS-Windows%2010%2F11-0078D6?style=flat-square&logo=windows&logoColor=white)
 
-  [About](#-about) 
-**• [Features](#-features) 
-**• [Screenshots](#-screenshots) 
+[About](#-about) 
+• [Features](#-features) 
+• [Screenshots](#-screenshots) 
 • [Quick Start](#-quick-start) 
 • [Portable Installer](#-portable-installer-windows) 
 • [Architecture](#️-system-architecture) 
